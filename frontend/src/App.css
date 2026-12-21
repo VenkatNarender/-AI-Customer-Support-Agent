@@ -148,3 +148,68 @@ body {
 .input-area input:disabled {
   background: #f1f5f9;
 }
+
+/* Markdown response formatting */
+
+.bot-message p {
+  margin: 0 0 10px;
+  line-height: 1.6;
+}
+
+.bot-message p:last-child {
+  margin-bottom: 0;
+}
+
+.bot-message strong {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.bot-message ul,
+.bot-message ol {
+  padding-left: 22px;
+  margin: 8px 0;
+}
+
+.bot-message li {
+  margin-bottom: 5px;
+}
+
+.bot-message h1,
+.bot-message h2,
+.bot-message h3 {
+  margin: 10px 0;
+  color: #0f172a;
+}
+/* AI response Markdown formatting */
+
+.bot-message p {
+  margin: 0 0 10px;
+  line-height: 1.6;
+}
+
+.bot-message p:last-child {
+  margin-bottom: 0;
+}
+
+.bot-message strong {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.bot-message ul,
+.bot-message ol {
+  padding-left: 22px;
+  margin: 8px 0;
+}
+
+.bot-message li {
+  margin-bottom: 5px;
+}
+
+.bot-message h1,
+.bot-message h2,
+.bot-message h3 {
+  margin: 10px 0;
+  color: #0f172a;
+}

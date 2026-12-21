@@ -1,14 +1,17 @@
 import { useState } from "react";
+import ReactMarkdown from "react-markdown";
 import "./App.css";
 
 function App() {
   const [message, setMessage] = useState("");
+
   const [messages, setMessages] = useState([
     {
       role: "bot",
       text: "Hello! 👋 I'm NovaShop's AI support assistant. How can I help you today?",
     },
   ]);
+
   const [loading, setLoading] = useState(false);
 
   const sendMessage = async () => {
@@ -18,7 +21,7 @@ function App() {
 
     const userMessage = message.trim();
 
-    // Show user's message immediately
+    // Display user message immediately
     setMessages((previousMessages) => [
       ...previousMessages,
       {
@@ -55,28 +58,31 @@ function App() {
         },
       ]);
     } catch (error) {
-  console.error("Error communicating with backend:", error);
+      console.error("Error communicating with backend:", error);
 
-  setMessages((previousMessages) => [
-    ...previousMessages,
-    {
-      role: "bot",
-      text: "Sorry, something went wrong while processing your request. Please try again later.",
-    },
-  ]);
-} finally {
+      setMessages((previousMessages) => [
+        ...previousMessages,
+        {
+          role: "bot",
+          text: "Sorry, something went wrong while processing your request. Please try again later.",
+        },
+      ]);
+    } finally {
       setLoading(false);
     }
   };
 
   const handleKeyDown = (event) => {
-    if (event.key === "Enter") {
+    if (event.key === "Enter" && !event.shiftKey) {
+      event.preventDefault();
       sendMessage();
     }
   };
 
   return (
     <div className="app">
+
+      {/* Header */}
       <header className="header">
         <div>
           <h1>NovaShop AI</h1>
@@ -89,7 +95,10 @@ function App() {
         </div>
       </header>
 
+      {/* Main Chat Container */}
       <main className="chat-container">
+
+        {/* Welcome Section */}
         <div className="welcome">
           <div className="bot-icon">🤖</div>
 
@@ -101,6 +110,7 @@ function App() {
           </p>
         </div>
 
+        {/* Chat Messages */}
         <div className="messages">
           {messages.map((chatMessage, index) => (
             <div
@@ -111,10 +121,17 @@ function App() {
                   : "bot-message"
               }`}
             >
-              {chatMessage.text}
+              {chatMessage.role === "bot" ? (
+                <ReactMarkdown>
+                  {chatMessage.text}
+                </ReactMarkdown>
+              ) : (
+                chatMessage.text
+              )}
             </div>
           ))}
 
+          {/* Loading Indicator */}
           {loading && (
             <div className="message bot-message">
               Thinking...
@@ -122,6 +139,7 @@ function App() {
           )}
         </div>
 
+        {/* Message Input */}
         <div className="input-area">
           <input
             type="text"
@@ -132,10 +150,14 @@ function App() {
             disabled={loading}
           />
 
-          <button onClick={sendMessage} disabled={loading}>
+          <button
+            onClick={sendMessage}
+            disabled={loading || !message.trim()}
+          >
             {loading ? "..." : "Send"}
           </button>
         </div>
+
       </main>
     </div>
   );
