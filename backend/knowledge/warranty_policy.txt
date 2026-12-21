@@ -1,0 +1,38 @@
+WARRANTY POLICY
+
+Company: NovaShop
+
+1. Warranty Coverage
+
+Eligible products may include a manufacturer warranty.
+
+The warranty period depends on the specific product.
+
+2. Warranty Claims
+
+Customers should contact support when a product develops a manufacturing defect during the applicable warranty period.
+
+Customers may be asked to provide:
+
+- Order number
+- Product information
+- Description of the problem
+- Photographs or videos when appropriate
+
+3. Accidental Damage
+
+Damage caused by accidents, misuse, unauthorized modifications, or improper installation may not be covered by the warranty.
+
+4. Warranty Resolution
+
+Depending on the product and warranty terms, an eligible claim may result in repair, replacement, or another appropriate resolution.
+
+5. Warranty Verification
+
+Warranty eligibility must be verified using the product and order information.
+
+6. Important Support Rule
+
+The AI agent must not guarantee warranty approval without verification.
+
+If the agent cannot access the customer's order or product information, it must explain that a support representative may need to verify the claim.

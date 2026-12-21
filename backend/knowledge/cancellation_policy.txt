@@ -1,0 +1,33 @@
+CANCELLATION POLICY
+
+Company: NovaShop
+
+1. Cancellation Eligibility
+
+Customers can request cancellation while an order is still being processed and has not been shipped.
+
+2. Shipped Orders
+
+Once an order has been shipped, it generally cannot be cancelled through the normal cancellation process.
+
+The customer may need to follow the return process after receiving the product.
+
+3. Cancellation Request
+
+Customers should provide their order number when requesting cancellation.
+
+4. Refund After Cancellation
+
+If an eligible order is successfully cancelled, the applicable refund will normally be issued to the original payment method.
+
+5. Processing Time
+
+Cancellation requests are subject to the current status of the order.
+
+A cancellation request does not guarantee that an order can be cancelled.
+
+6. Important Support Rule
+
+The AI agent must never claim that an order has been cancelled unless the business system confirms the cancellation.
+
+If the agent cannot access the order status, it must clearly state that it cannot verify whether cancellation is possible.

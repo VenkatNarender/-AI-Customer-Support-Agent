@@ -1,0 +1,49 @@
+NOVASHOP FREQUENTLY ASKED QUESTIONS
+
+Q1. How can I track my order?
+
+Customers can use the tracking number provided after their order has been shipped.
+
+Q2. How long does standard shipping take?
+
+Standard shipping normally takes 3–7 business days after shipment.
+
+Q3. How long does express shipping take?
+
+Express shipping normally takes 1–3 business days after shipment.
+
+Q4. Can I cancel my order?
+
+An order can generally be cancelled while it is still being processed and has not been shipped.
+
+Q5. How long do I have to request a refund?
+
+Customers can generally request a refund within 30 days of receiving an eligible order.
+
+Q6. How long does a refund take?
+
+Once an eligible return is received and approved, the refund is normally initiated within 5 business days. The payment provider or bank may require additional time.
+
+Q7. What information is needed for customer support?
+
+Depending on the issue, support may request the customer's order number, email address, product information, or other relevant details.
+
+Q8. Can the AI agent check my order?
+
+The AI agent can only verify order-specific information when it is connected to the appropriate business system.
+
+Q9. Can the AI agent process my refund?
+
+The AI agent should not claim that a refund was processed unless the business system confirms the action.
+
+Q10. Can I speak with a human?
+
+Yes. If an issue requires human assistance or cannot be resolved by the AI agent, the customer should be offered escalation to a human support representative.
+
+Q11. What should I do if my package is delayed?
+
+Customers should first check their tracking information. If tracking has not changed for several business days, they should contact support.
+
+Q12. What if my product arrives damaged?
+
+Customers should contact support within 7 days of delivery and may be asked to provide photographs or other evidence.

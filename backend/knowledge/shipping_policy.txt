@@ -1,0 +1,39 @@
+SHIPPING POLICY
+
+Company: NovaShop
+
+1. Standard Shipping
+
+Standard shipping normally takes 3–7 business days after the order has been shipped.
+
+2. Express Shipping
+
+Express shipping normally takes 1–3 business days after the order has been shipped.
+
+3. Processing Time
+
+Orders are normally processed within 1–2 business days before shipment.
+
+4. Tracking
+
+Customers receive a tracking number when their order is shipped.
+
+Customers can use the tracking number to check the latest shipment updates.
+
+5. Delayed Orders
+
+If an order is delayed, the customer should first check the tracking information.
+
+If the tracking information has not changed for several business days, the customer should contact support.
+
+6. Lost Packages
+
+If a carrier confirms that a package is lost, the customer should contact support.
+
+Support may investigate the shipment and determine the appropriate resolution.
+
+7. Important Support Rule
+
+The AI agent must never invent tracking information, delivery dates, shipping status, or carrier information.
+
+If the agent does not have access to the order system, it must clearly state that it cannot verify the customer's specific shipment.
