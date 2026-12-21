@@ -266,6 +266,12 @@ These documents provide information for answering common customer support questi
 
 ---
 
+## 📸 Application Screenshots
+
+### AI Customer Support Chatbot
+
+![Customer Support Agent](screenshots/customer-support-demo.png)
+
 ## 🔮 Future Enhancements
 
 - User authentication and authorization.
